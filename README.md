@@ -1,24 +1,55 @@
-### Hi there 👋
+# Hi, I'm Diego Guinalia Ruy 👋
 
+**Senior Software Engineer | Backend & Distributed Systems**
 
-<div align="center">
-  <a href="https://github.com/DiegoGuinalia">
-<!--   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DiegoGuinalia&show_icons=true&theme=dracula&include_all_commits=true"/> -->
-  <img height="300em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoGuinalia&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Diego-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  
-  <img align="center" alt="Diego-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Diego-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Diego-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Diego-Ruby" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/ruby/ruby-original.svg">
-</div>
-  
-  ##
- 
-<div> 
-  <a href="https://www.linkedin.com/in/diego-guinalia-ruy-872723104/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
- 
-</div>
+I’m a software engineer with 8+ years of experience building scalable applications, backend services, and distributed systems. I’ve worked with companies such as iFood and Delivery Center, combining technical problem-solving with a focus on business impact, reliability, and maintainability.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-guinalia-ruy-872723104/)
+
+## What I do
+
+- Design and develop backend services, REST APIs, and microservices.
+- Build real-time applications and distributed systems.
+- Work across the stack, from databases and cloud infrastructure to user-facing applications.
+- Focus on clean architecture, automated testing, and long-term maintainability.
+
+## Technical expertise
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Ruby, Ruby on Rails, Elixir, Phoenix, Node.js, Java, Kotlin, Spring Boot |
+| Frontend | React, TypeScript, JavaScript |
+| Data | PostgreSQL, MySQL, Redis |
+| Infrastructure | AWS, Docker |
+| Integration | REST APIs, gRPC, Microservices |
+
+## Engineering highlight
+
+At Delivery Center, I contributed to the development of a real-time delivery tracking platform using Ruby, Elixir, Phoenix, React, and gRPC.
+
+The project leveraged the actor model in Elixir and enabled the company to replace a paid third-party service with an in-house solution.
+
+## Selected public projects
+
+| Project | Description |
+| --- | --- |
+| [PopMenu](https://github.com/DiegoGuinalia/Pop-Menu) | Backend application with Docker, automated tests, and Swagger API documentation. |
+| [Order Normalization API](https://github.com/DiegoGuinalia/DC) | Ruby API for standardizing incoming order data, with documented data models and RSpec tests. |
+| [ZSSN](https://github.com/DiegoGuinalia/ZSSN-Zombie-Survival-Social-Network-) | Backend coding challenge covering resource management, trading, and reporting through REST endpoints. |
+
+## What's next
+
+I'm expanding my expertise into **AI Engineering**, with a particular interest in integrating AI capabilities into reliable, production-oriented software.
+
+My learning focus includes:
+
+- LLM-powered applications and structured outputs
+- Retrieval-augmented generation (RAG)
+- AI agents and tool integration
+- Evaluation, reliability, and observability of AI systems
+
+## Let's connect
+
+I'm interested in challenging engineering problems, distributed systems, and practical applications of AI.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/diego-guinalia-ruy-872723104/)
