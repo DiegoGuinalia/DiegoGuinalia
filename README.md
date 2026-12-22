@@ -48,8 +48,3 @@ My learning focus includes:
 - AI agents and tool integration
 - Evaluation, reliability, and observability of AI systems
 
-## Let's connect
-
-I'm interested in challenging engineering problems, distributed systems, and practical applications of AI.
-
-[Find me on LinkedIn](https://www.linkedin.com/in/diego-guinalia-ruy-872723104/)
